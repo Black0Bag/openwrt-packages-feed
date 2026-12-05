@@ -1,41 +1,37 @@
-[20:05:31] ============================================================
-[20:05:31] Auto-sync 启动
-[20:05:31] ━━━ 加载同步源配置 ━━━
-[20:05:31]   📄 已加载: luci-app-aurora-config.yml (Aurora 主题配置应用)
-[20:05:31]   📄 已加载: luci-app-cloud-clipboard.yml (cloud-clipboard-go: LuCI app + service files + binary)
-[20:05:31]   📄 已加载: luci-app-passwall.yml (PassWall 代理管理界面)
-[20:05:31]   📄 已加载: luci-theme-aurora.yml (Aurora 主题 (Vite + Tailwind CSS))
-[20:05:31] 源仓库数: 4
-[20:05:31] 本地 tracked 文件: 289 个
-[20:05:31] ━━━ 同步: eamonxg/luci-app-aurora-config [luci-app-aurora-config.yml]/(root) → luci-app-aurora-config/ ━━━
-[20:05:31]   描述: Aurora 主题配置应用
-[20:05:32]   eamonxg/luci-app-aurora-config 默认分支: master
-[20:05:32]   (root): 102 个文件 (排除 7 项)
-[20:05:32]   小计: +0 ~0 -0 错误:0
-[20:05:32] ━━━ 同步: Jonnyan404/cloud-clipboard-go [luci-app-cloud-clipboard.yml]/openwrt/luci-app-cloud-clipboard → luci-app-cloud-clipboard/ ━━━
-[20:05:32]   描述: cloud-clipboard-go: LuCI app + service files + binary
-[20:05:33]   Jonnyan404/cloud-clipboard-go 默认分支: main
-[20:05:33]   openwrt/luci-app-cloud-clipboard: 11 个文件
-[20:05:34]   ✅ hook 执行成功 (.tools/sync.d/luci-app-cloud-clipboard.hook.sh)
-[20:05:34]   小计: +0 ~0 -0 错误:0
-[20:05:34] ━━━ 同步: Openwrt-Passwall/openwrt-passwall [luci-app-passwall.yml]/luci-app-passwall → luci-app-passwall/ ━━━
-[20:05:34]   描述: PassWall 代理管理界面
-[20:05:35]   Openwrt-Passwall/openwrt-passwall 默认分支: main
-[20:05:35]   luci-app-passwall: 129 个文件
-[20:05:36]   ~ 更新: luci-app-passwall/luasrc/model/cbi/passwall/client/app_update.lua
-[20:05:36]   ~ 更新: luci-app-passwall/luasrc/model/cbi/passwall/client/rule.lua
-[20:05:37]   ~ 更新: luci-app-passwall/luasrc/passwall/api.lua
-[20:05:37]   ~ 更新: luci-app-passwall/root/usr/share/passwall/0_default_config
-[20:05:37]   ~ 更新: luci-app-passwall/root/usr/share/passwall/rule_update.lua
-[20:05:37]   小计: +0 ~5 -0 错误:0
-[20:05:37] ━━━ 同步: eamonxg/luci-theme-aurora [luci-theme-aurora.yml]/(root) → luci-theme-aurora/ ━━━
-[20:05:37]   描述: Aurora 主题 (Vite + Tailwind CSS)
-[20:05:38]   eamonxg/luci-theme-aurora 默认分支: master
-[20:05:38]   (root): 32 个文件 (排除 8 项)
-[20:05:38]   小计: +0 ~0 -0 错误:0
-[20:05:38] 
-[20:05:38] ━━━ 汇总 ━━━
-[20:05:38]   新增: 0
-[20:05:38]   更新: 5
-[20:05:38]   删除: 0
-[20:05:38]   错误: 0
+[01:37:23] ============================================================
+[01:37:23] Auto-sync 启动
+[01:37:23] ━━━ 加载同步源配置 ━━━
+[01:37:23]   📄 已加载: luci-app-aurora-config.yml (Aurora 主题配置应用)
+[01:37:23]   📄 已加载: luci-app-cloud-clipboard.yml (cloud-clipboard-go: LuCI app + service files + binary)
+[01:37:23]   📄 已加载: luci-app-passwall.yml (PassWall 代理管理界面)
+[01:37:23]   📄 已加载: luci-theme-aurora.yml (Aurora 主题 (Vite + Tailwind CSS))
+[01:37:23] 源仓库数: 4
+[01:37:23] 本地 tracked 文件: 289 个
+[01:37:23] ━━━ 同步: eamonxg/luci-app-aurora-config [luci-app-aurora-config.yml]/(root) → luci-app-aurora-config/ ━━━
+[01:37:23]   描述: Aurora 主题配置应用
+[01:37:23]   eamonxg/luci-app-aurora-config 默认分支: master
+[01:37:24]   (root): 102 个文件 (排除 7 项)
+[01:37:24]   小计: +0 ~0 -0 错误:0
+[01:37:24] ━━━ 同步: Jonnyan404/cloud-clipboard-go [luci-app-cloud-clipboard.yml]/openwrt/luci-app-cloud-clipboard → luci-app-cloud-clipboard/ ━━━
+[01:37:24]   描述: cloud-clipboard-go: LuCI app + service files + binary
+[01:37:24]   Jonnyan404/cloud-clipboard-go 默认分支: main
+[01:37:24]   openwrt/luci-app-cloud-clipboard: 11 个文件
+[01:37:25]   ✅ hook 执行成功 (.tools/sync.d/luci-app-cloud-clipboard.hook.sh)
+[01:37:25]   小计: +0 ~0 -0 错误:0
+[01:37:25] ━━━ 同步: Openwrt-Passwall/openwrt-passwall [luci-app-passwall.yml]/luci-app-passwall → luci-app-passwall/ ━━━
+[01:37:25]   描述: PassWall 代理管理界面
+[01:37:26]   Openwrt-Passwall/openwrt-passwall 默认分支: main
+[01:37:26]   luci-app-passwall: 129 个文件
+[01:37:26]   小计: +0 ~0 -0 错误:0
+[01:37:26] ━━━ 同步: eamonxg/luci-theme-aurora [luci-theme-aurora.yml]/(root) → luci-theme-aurora/ ━━━
+[01:37:26]   描述: Aurora 主题 (Vite + Tailwind CSS)
+[01:37:26]   eamonxg/luci-theme-aurora 默认分支: master
+[01:37:26]   (root): 32 个文件 (排除 8 项)
+[01:37:26]   小计: +0 ~0 -0 错误:0
+[01:37:26] 
+[01:37:26] ━━━ 汇总 ━━━
+[01:37:26]   新增: 0
+[01:37:26]   更新: 0
+[01:37:26]   删除: 0
+[01:37:26]   错误: 0
+[01:37:26] ✅ 所有文件已是最新
