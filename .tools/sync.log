@@ -1,37 +1,42 @@
-[14:35:22] ============================================================
-[14:35:22] Auto-sync 启动
-[14:35:22] ━━━ 加载同步源配置 ━━━
-[14:35:22]   📄 已加载: luci-app-aurora-config.yml (Aurora 主题配置应用)
-[14:35:22]   📄 已加载: luci-app-cloud-clipboard.yml (cloud-clipboard-go: LuCI app + service files + binary)
-[14:35:22]   📄 已加载: luci-app-passwall.yml (PassWall 代理管理界面)
-[14:35:22]   📄 已加载: luci-theme-aurora.yml (Aurora 主题 (Vite + Tailwind CSS))
-[14:35:22] 源仓库数: 4
-[14:35:22] 本地 tracked 文件: 289 个
-[14:35:22] ━━━ 同步: eamonxg/luci-app-aurora-config [luci-app-aurora-config.yml]/(root) → luci-app-aurora-config/ ━━━
-[14:35:22]   描述: Aurora 主题配置应用
-[14:35:22]   eamonxg/luci-app-aurora-config 默认分支: master
-[14:35:23]   (root): 102 个文件 (排除 7 项)
-[14:35:23]   小计: +0 ~0 -0 错误:0
-[14:35:23] ━━━ 同步: Jonnyan404/cloud-clipboard-go [luci-app-cloud-clipboard.yml]/openwrt/luci-app-cloud-clipboard → luci-app-cloud-clipboard/ ━━━
-[14:35:23]   描述: cloud-clipboard-go: LuCI app + service files + binary
-[14:35:23]   Jonnyan404/cloud-clipboard-go 默认分支: main
-[14:35:24]   openwrt/luci-app-cloud-clipboard: 11 个文件
-[14:35:25]   ✅ hook 执行成功 (.tools/sync.d/luci-app-cloud-clipboard.hook.sh)
-[14:35:25]   小计: +0 ~0 -0 错误:0
-[14:35:25] ━━━ 同步: Openwrt-Passwall/openwrt-passwall [luci-app-passwall.yml]/luci-app-passwall → luci-app-passwall/ ━━━
-[14:35:25]   描述: PassWall 代理管理界面
-[14:35:26]   Openwrt-Passwall/openwrt-passwall 默认分支: main
-[14:35:26]   luci-app-passwall: 129 个文件
-[14:35:26]   小计: +0 ~0 -0 错误:0
-[14:35:26] ━━━ 同步: eamonxg/luci-theme-aurora [luci-theme-aurora.yml]/(root) → luci-theme-aurora/ ━━━
-[14:35:26]   描述: Aurora 主题 (Vite + Tailwind CSS)
-[14:35:27]   eamonxg/luci-theme-aurora 默认分支: master
-[14:35:27]   (root): 32 个文件 (排除 8 项)
-[14:35:27]   小计: +0 ~0 -0 错误:0
-[14:35:27] 
-[14:35:27] ━━━ 汇总 ━━━
-[14:35:27]   新增: 0
-[14:35:27]   更新: 0
-[14:35:27]   删除: 0
-[14:35:27]   错误: 0
-[14:35:27] ✅ 所有文件已是最新
+[08:53:48] ============================================================
+[08:53:48] Auto-sync 启动
+[08:53:48] ━━━ 加载同步源配置 ━━━
+[08:53:48]   📄 已加载: luci-app-aurora-config.yml (Aurora 主题配置应用)
+[08:53:48]   📄 已加载: luci-app-cloud-clipboard.yml (cloud-clipboard-go: LuCI app + service files + binary)
+[08:53:48]   📄 已加载: luci-app-passwall.yml (PassWall 代理管理界面)
+[08:53:48]   📄 已加载: luci-theme-aurora.yml (Aurora 主题 (Vite + Tailwind CSS))
+[08:53:48] 源仓库数: 4
+[08:53:48] 本地 tracked 文件: 289 个
+[08:53:48] ━━━ 同步: eamonxg/luci-app-aurora-config [luci-app-aurora-config.yml]/(root) → luci-app-aurora-config/ ━━━
+[08:53:48]   描述: Aurora 主题配置应用
+[08:53:49]   eamonxg/luci-app-aurora-config 默认分支: master
+[08:53:49]   (root): 102 个文件 (排除 7 项)
+[08:53:49]   小计: +0 ~0 -0 错误:0
+[08:53:49] ━━━ 同步: Jonnyan404/cloud-clipboard-go [luci-app-cloud-clipboard.yml]/openwrt/luci-app-cloud-clipboard → luci-app-cloud-clipboard/ ━━━
+[08:53:49]   描述: cloud-clipboard-go: LuCI app + service files + binary
+[08:53:50]   Jonnyan404/cloud-clipboard-go 默认分支: main
+[08:53:50]   openwrt/luci-app-cloud-clipboard: 11 个文件
+[08:53:57]   ✅ hook 执行成功 (.tools/sync.d/luci-app-cloud-clipboard.hook.sh)
+[08:53:57]   小计: +0 ~0 -0 错误:0
+[08:53:57] ━━━ 同步: Openwrt-Passwall/openwrt-passwall [luci-app-passwall.yml]/luci-app-passwall → luci-app-passwall/ ━━━
+[08:53:57]   描述: PassWall 代理管理界面
+[08:53:57]   Openwrt-Passwall/openwrt-passwall 默认分支: main
+[08:53:57]   luci-app-passwall: 129 个文件
+[08:53:58]   ~ 更新: luci-app-passwall/luasrc/passwall/api.lua
+[08:53:58]   ~ 更新: luci-app-passwall/root/etc/hotplug.d/iface/98-passwall
+[08:53:58]   ~ 更新: luci-app-passwall/root/usr/share/passwall/iptables.sh
+[08:53:59]   ~ 更新: luci-app-passwall/root/usr/share/passwall/nftables.sh
+[08:53:59]   ~ 更新: luci-app-passwall/root/usr/share/passwall/subscribe.lua
+[08:54:00]   ~ 更新: luci-app-passwall/root/usr/share/passwall/utils.sh
+[08:54:00]   小计: +0 ~6 -0 错误:0
+[08:54:00] ━━━ 同步: eamonxg/luci-theme-aurora [luci-theme-aurora.yml]/(root) → luci-theme-aurora/ ━━━
+[08:54:00]   描述: Aurora 主题 (Vite + Tailwind CSS)
+[08:54:00]   eamonxg/luci-theme-aurora 默认分支: master
+[08:54:00]   (root): 32 个文件 (排除 8 项)
+[08:54:00]   小计: +0 ~0 -0 错误:0
+[08:54:00] 
+[08:54:00] ━━━ 汇总 ━━━
+[08:54:00]   新增: 0
+[08:54:00]   更新: 6
+[08:54:00]   删除: 0
+[08:54:00]   错误: 0
