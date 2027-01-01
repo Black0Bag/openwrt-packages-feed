@@ -1,50 +1,74 @@
-[00:21:56] ============================================================
-[00:21:56] Auto-sync 启动
-[00:21:56] ━━━ 加载同步源配置 ━━━
-[00:21:56]   📄 已加载: luci-app-aurora-config.yml (Aurora 主题配置应用)
-[00:21:56]   📄 已加载: luci-app-cloud-clipboard.yml (cloud-clipboard-go: LuCI app + service files + binary)
-[00:21:56]   📄 已加载: luci-app-passwall.yml (PassWall 代理管理界面)
-[00:21:56]   📄 已加载: luci-theme-aurora.yml (Aurora 主题 (Vite + Tailwind CSS))
-[00:21:56] 源仓库数: 4
-[00:21:56] 本地 tracked 文件: 292 个
-[00:21:56] ━━━ 同步: eamonxg/luci-app-aurora-config [luci-app-aurora-config.yml]/(root) → luci-app-aurora-config/ ━━━
-[00:21:56]   描述: Aurora 主题配置应用
-[00:21:56]   eamonxg/luci-app-aurora-config 默认分支: master
-[00:21:57]   (root): 102 个文件 (排除 7 项)
-[00:21:57]   小计: +0 ~0 -0 错误:0
-[00:21:57] ━━━ 同步: Jonnyan404/cloud-clipboard-go [luci-app-cloud-clipboard.yml]/openwrt/luci-app-cloud-clipboard → luci-app-cloud-clipboard/ ━━━
-[00:21:57]   描述: cloud-clipboard-go: LuCI app + service files + binary
-[00:21:57]   Jonnyan404/cloud-clipboard-go 默认分支: main
-[00:21:57]   openwrt/luci-app-cloud-clipboard: 11 个文件
-[00:21:58]   ✅ hook 执行成功 (.tools/sync.d/luci-app-cloud-clipboard.hook.sh)
-[00:21:58]   小计: +0 ~0 -0 错误:0
-[00:21:58] ━━━ 同步: Openwrt-Passwall/openwrt-passwall [luci-app-passwall.yml]/luci-app-passwall → luci-app-passwall/ ━━━
-[00:21:58]   描述: PassWall 代理管理界面
-[00:21:59]   Openwrt-Passwall/openwrt-passwall 默认分支: main
-[00:21:59]   luci-app-passwall: 132 个文件
-[00:21:59]   ~ 更新: luci-app-passwall/luasrc/model/cbi/passwall/client/other.lua
-[00:22:00]   ~ 更新: luci-app-passwall/luasrc/model/cbi/passwall/client/type/0_socks.lua
-[00:22:00]   ~ 更新: luci-app-passwall/luasrc/model/cbi/passwall/client/type/3_ss-rust.lua
-[00:22:00]   ~ 更新: luci-app-passwall/luasrc/model/cbi/passwall/server/server_config.lua
-[00:22:01]   ~ 更新: luci-app-passwall/luasrc/passwall/api.lua
-[00:22:01]   ~ 更新: luci-app-passwall/luasrc/passwall/util_sing-box.lua
-[00:22:01]   ~ 更新: luci-app-passwall/luasrc/passwall/util_xray.lua
-[00:22:02]   ~ 更新: luci-app-passwall/po/zh-cn/passwall.po
-[00:22:02]   ~ 更新: luci-app-passwall/po/zh-tw/passwall.po
-[00:22:02]   ~ 更新: luci-app-passwall/root/usr/share/passwall/0_default_config
-[00:22:03]   ~ 更新: luci-app-passwall/root/usr/share/passwall/app.sh
-[00:22:03]   ~ 更新: luci-app-passwall/root/usr/share/passwall/helper_smartdns_add.lua
-[00:22:03]   ~ 更新: luci-app-passwall/root/usr/share/passwall/nftables.sh
-[00:22:04]   ~ 更新: luci-app-passwall/root/usr/share/passwall/subscribe.lua
-[00:22:04]   小计: +0 ~14 -0 错误:0
-[00:22:04] ━━━ 同步: eamonxg/luci-theme-aurora [luci-theme-aurora.yml]/(root) → luci-theme-aurora/ ━━━
-[00:22:04]   描述: Aurora 主题 (Vite + Tailwind CSS)
-[00:22:04]   eamonxg/luci-theme-aurora 默认分支: master
-[00:22:04]   (root): 32 个文件 (排除 8 项)
-[00:22:04]   小计: +0 ~0 -0 错误:0
-[00:22:04] 
-[00:22:04] ━━━ 汇总 ━━━
-[00:22:04]   新增: 0
-[00:22:04]   更新: 14
-[00:22:04]   删除: 0
-[00:22:04]   错误: 0
+[00:06:09] ============================================================
+[00:06:09] Auto-sync 启动
+[00:06:09] ━━━ 加载同步源配置 ━━━
+[00:06:09]   📄 已加载: luci-app-aurora-config.yml (Aurora 主题配置应用)
+[00:06:09]   📄 已加载: luci-app-cloud-clipboard.yml (cloud-clipboard-go: LuCI app + service files + binary)
+[00:06:09]   📄 已加载: luci-app-passwall.yml (PassWall 代理管理界面)
+[00:06:09]   📄 已加载: luci-theme-aurora.yml (Aurora 主题 (Vite + Tailwind CSS))
+[00:06:09] 源仓库数: 4
+[00:06:09] 本地 tracked 文件: 292 个
+[00:06:09] ━━━ 同步: eamonxg/luci-app-aurora-config [luci-app-aurora-config.yml]/(root) → luci-app-aurora-config/ ━━━
+[00:06:09]   描述: Aurora 主题配置应用
+[00:06:09]   eamonxg/luci-app-aurora-config 默认分支: master
+[00:06:09]   (root): 102 个文件 (排除 7 项)
+[00:06:10]   ~ 更新: luci-app-aurora-config/.dev/src/resource/aurora/presets.json
+[00:06:10]   ~ 更新: luci-app-aurora-config/.dev/src/resource/view/aurora/marketplace.js
+[00:06:10]   ~ 更新: luci-app-aurora-config/.dev/src/resource/view/aurora/studio.js
+[00:06:10]   ~ 更新: luci-app-aurora-config/.dev/tests/builtin-presets.test.mjs
+[00:06:10]   ~ 更新: luci-app-aurora-config/.dev/tests/marketplace-view.test.mjs
+[00:06:11]   ~ 更新: luci-app-aurora-config/.dev/tests/studio-layout.test.mjs
+[00:06:11]   ~ 更新: luci-app-aurora-config/Makefile
+[00:06:11]   ~ 更新: luci-app-aurora-config/htdocs/luci-static/resources/aurora/presets.json
+[00:06:11]   ~ 更新: luci-app-aurora-config/htdocs/luci-static/resources/view/aurora/marketplace.js
+[00:06:11]   ~ 更新: luci-app-aurora-config/htdocs/luci-static/resources/view/aurora/studio.js
+[00:06:12]   ~ 更新: luci-app-aurora-config/root/usr/share/aurora/default.template
+[00:06:12]   小计: +0 ~11 -0 错误:0
+[00:06:12] ━━━ 同步: Jonnyan404/cloud-clipboard-go [luci-app-cloud-clipboard.yml]/openwrt/luci-app-cloud-clipboard → luci-app-cloud-clipboard/ ━━━
+[00:06:12]   描述: cloud-clipboard-go: LuCI app + service files + binary
+[00:06:12]   Jonnyan404/cloud-clipboard-go 默认分支: main
+[00:06:12]   openwrt/luci-app-cloud-clipboard: 11 个文件
+[00:06:13]   ✅ hook 执行成功 (.tools/sync.d/luci-app-cloud-clipboard.hook.sh)
+[00:06:13]   小计: +0 ~0 -0 错误:0
+[00:06:13] ━━━ 同步: Openwrt-Passwall/openwrt-passwall [luci-app-passwall.yml]/luci-app-passwall → luci-app-passwall/ ━━━
+[00:06:13]   描述: PassWall 代理管理界面
+[00:06:13]   Openwrt-Passwall/openwrt-passwall 默认分支: main
+[00:06:14]   luci-app-passwall: 132 个文件
+[00:06:14]   ~ 更新: luci-app-passwall/Makefile
+[00:06:14]   ~ 更新: luci-app-passwall/luasrc/model/cbi/passwall/client/haproxy.lua
+[00:06:14]   ~ 更新: luci-app-passwall/luasrc/passwall/api.lua
+[00:06:14]   ~ 更新: luci-app-passwall/luasrc/passwall/util_xray.lua
+[00:06:15]   ~ 更新: luci-app-passwall/luasrc/view/passwall/global/status.htm
+[00:06:15]   ~ 更新: luci-app-passwall/luasrc/view/passwall/node_config/link_share_man.htm
+[00:06:15]   ~ 更新: luci-app-passwall/po/zh-cn/passwall.po
+[00:06:15]   ~ 更新: luci-app-passwall/po/zh-tw/passwall.po
+[00:06:15]   ~ 更新: luci-app-passwall/root/etc/init.d/passwall
+[00:06:16]   ~ 更新: luci-app-passwall/root/etc/uci-defaults/luci-app-passwall
+[00:06:16]   ~ 更新: luci-app-passwall/root/etc/uci-defaults/luci-app-passwall_server
+[00:06:16]   ~ 更新: luci-app-passwall/root/usr/share/passwall/app.sh
+[00:06:16]   ~ 更新: luci-app-passwall/root/usr/share/passwall/haproxy.lua
+[00:06:16]   ~ 更新: luci-app-passwall/root/usr/share/passwall/lease2hosts.sh
+[00:06:17]   ~ 更新: luci-app-passwall/root/usr/share/passwall/rules/chnlist
+[00:06:17]   ~ 更新: luci-app-passwall/root/usr/share/passwall/rules/chnroute
+[00:06:17]   ~ 更新: luci-app-passwall/root/usr/share/passwall/rules/chnroute6
+[00:06:17]   ~ 更新: luci-app-passwall/root/usr/share/passwall/rules/gfwlist
+[00:06:17]   ~ 更新: luci-app-passwall/root/usr/share/passwall/subscribe.lua
+[00:06:17]   小计: +0 ~19 -0 错误:0
+[00:06:17] ━━━ 同步: eamonxg/luci-theme-aurora [luci-theme-aurora.yml]/(root) → luci-theme-aurora/ ━━━
+[00:06:17]   描述: Aurora 主题 (Vite + Tailwind CSS)
+[00:06:18]   eamonxg/luci-theme-aurora 默认分支: master
+[00:06:18]   (root): 32 个文件 (排除 8 项)
+[00:06:18]   ~ 更新: luci-theme-aurora/Makefile
+[00:06:18]   ~ 更新: luci-theme-aurora/htdocs/luci-static/aurora/images/app-icon-192x192.png
+[00:06:19]   ~ 更新: luci-theme-aurora/htdocs/luci-static/aurora/images/app-icon-512x512.png
+[00:06:19]   ~ 更新: luci-theme-aurora/htdocs/luci-static/aurora/images/apple-touch-icon.png
+[00:06:19]   ~ 更新: luci-theme-aurora/htdocs/luci-static/aurora/images/favicon.ico
+[00:06:19]   ~ 更新: luci-theme-aurora/htdocs/luci-static/aurora/images/logo.svg
+[00:06:19]   ~ 更新: luci-theme-aurora/htdocs/luci-static/resources/menu-aurora.js
+[00:06:19]   ~ 更新: luci-theme-aurora/ucode/template/themes/aurora/header.ut
+[00:06:19]   小计: +0 ~8 -0 错误:0
+[00:06:19] 
+[00:06:19] ━━━ 汇总 ━━━
+[00:06:19]   新增: 0
+[00:06:19]   更新: 38
+[00:06:19]   删除: 0
+[00:06:19]   错误: 0
